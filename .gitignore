@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Data files
+*.npz
+*.mat
+
+# SLURM output
+*.out
+*.err
+
+# System files
+.DS_Store
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Results to keep
+!channel_importance.png
+!feature_analysis.png
+!confusion_matrix.png
+
+# Model files
+*.pkl
+*.joblib
+
+# Large output files
+*.csv
+!results.csv
